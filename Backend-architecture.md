@@ -1,8 +1,6 @@
 # Product's infrastructure
 The Company wishes to use the architect structure of micro services. 
 
-## Micro services
-
 ![Teadelish infrastructure](https://github.com/Rememberall/teadelish/blob/master/sketch/infrastructure/Screen%20Shot%202018-03-10%20at%2010.35.38.png)
 
 Sources:
