@@ -1,0 +1,13 @@
+# Goal of [Prototype feed](https://github.com/Rememberall/teadelish/projects/1)
+
+## Feed page
+![Feed](https://github.com/Rememberall/teadelish/blob/master/figma/feed/Feed.png?raw=true)
+
+## Add tea
+![add tea](https://github.com/Rememberall/teadelish/blob/master/sketch/concepts/Adding%20tea.png?raw=true)
+
+## Check-in tea
+![Check-in tea](https://github.com/Rememberall/teadelish/blob/master/sketch/concepts/Sharing%20daily%20te_002.png)
+
+## Check-in tea at location
+![Check-in tea at location](https://github.com/Rememberall/teadelish/blob/master/sketch/concepts/Drinking%20tea%20near%20you_003.png?raw=true)
