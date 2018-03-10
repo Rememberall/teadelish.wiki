@@ -1,6 +1,6 @@
 Table of contents:
-- [Test](https://github.com/Rememberall/teadelish/wiki/Style-guide#test)
-- [Production](https://github.com/Rememberall/teadelish/wiki/Style-guide#production)
+- [Test](https://github.com/Rememberall/teadelish/wiki/Development-evironment#test)
+- [Production](https://github.com/Rememberall/teadelish/wiki/Development-evironment#production)
 
 
 # Test
