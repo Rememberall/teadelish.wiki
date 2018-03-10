@@ -12,13 +12,13 @@ They are mostly tea enthusiast but can be for anyone that wishes to keep an over
 
 ## What is our main income? 
 
-1. Advertisers
+1. Advertisement
 2. Sell data and statistics
 3. Placement of brands and locations
 4. Investors
 5. Build similar products for clients
 
-### 1. Advertisers
+### 1. Advertisement
 Marketors that wish to broaden their advertisement of tea can use our Product as a platform for that. There will be a fee for space and time of the advertisement. This Product will only allow relevant advertisement for this users. 
 
 A step further may be that tea brands that pay a fee to the Company can get their Twitter feed available in our Product as an RSS.
