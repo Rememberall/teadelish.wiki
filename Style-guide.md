@@ -1,5 +1,9 @@
 Table of contents:
 - [Goal of Prototype feed](https://github.com/Rememberall/teadelish/wiki/Style-guide#goal-of-prototype-feed)
+- [Feed page](https://github.com/Rememberall/teadelish/wiki/Style-guide#feed-page)
+- [Add tea](https://github.com/Rememberall/teadelish/wiki/Style-guide#add-tea)
+- [Check-in tea](https://github.com/Rememberall/teadelish/wiki/Style-guide#check-in-tea)
+- [Check-in tea at location](https://github.com/Rememberall/teadelish/wiki/Style-guide#check-in-tea-at-location)
 
 # Goal of [Prototype feed](https://github.com/Rememberall/teadelish/projects/1)
 
