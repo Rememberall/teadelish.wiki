@@ -17,7 +17,7 @@ They are mostly tea enthusiast but can be for anyone that wishes to keep an over
 Marketors that wish to broaden their advertisement of tea can use our Product as a platform for that. There will be a fee for space and time of the advertisement. This Product will only allow relevant advertisement for this users. A step further may be that tea brands that pay a fee to the Company can get their Twitter feed available in our Product as an RSS.
 
 ### 2. Sell data and statistics 
-Whenever companies want to know what users prefer to monitor want types of tea that sell, this information can be made available to them for a cost. The information the companies get is mainly gender, nationality and what brands they are interested in. No user information will be made public or sold to potential companies.
+Whenever companies want to know what users prefer they can monitor want types of tea that sell. This information can be made available to them for a cost. The information the companies get is mainly gender, nationality and what brands they are interested in. No user information will be made public or sold to potential companies.
 
 ### 3. Placement of brands and locations 
 Whenever a user searches for a location or a brand, companies can pay a fee to make their brand or location more available than others. This way if they wish to gain more attention they can participate in this manner since the Company is neutral to which brands or locations show up first.
