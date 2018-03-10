@@ -7,6 +7,10 @@ Table of contents:
 
 # Goal of [Prototype feed](https://github.com/Rememberall/teadelish/projects/1)
 
+Tools:
+- [Figma](https://www.figma.com/file/069zYqVkTXxC60EGAdpyk4qt/Feed)
+- Sketch
+
 ## Feed page
 ![Feed](https://github.com/Rememberall/teadelish/blob/master/figma/feed/Feed.png?raw=true)
 
