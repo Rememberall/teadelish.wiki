@@ -1,3 +1,6 @@
+Table of contents:
+- [Goal of Prototype feed](https://github.com/Rememberall/teadelish/wiki/Style-guide#goal-of-prototype-feed)
+
 # Goal of [Prototype feed](https://github.com/Rememberall/teadelish/projects/1)
 
 ## Feed page
