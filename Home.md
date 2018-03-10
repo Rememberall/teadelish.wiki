@@ -1,13 +1,13 @@
 Table of contents:
-- [Teadelish](https://github.com/Rememberall/teadelish/wiki/Home/#teadelish)
-- [1.1 What is Teadelish?](https://github.com/Rememberall/teadelish/wiki/Home/#what-is-teadelish)
-- [1.2 Who are the users?](https://github.com/Rememberall/teadelish/wiki/Home/#who-are-the-users)
+- [Teadelish](https://github.com/Rememberall/teadelish/wiki#teadelish)
+- [1.1 What is Teadelish?](https://github.com/Rememberall/teadelish/wiki#what-is-teadelish)
+- [1.2 Who are the users?](https://github.com/Rememberall/teadelish/wiki#who-are-the-users)
 - [1.3 What is our main income? ](https://github.com/Rememberall/teadelish/wiki#13-what-is-our-main-income)
-- [1.3.1 Advertisement](https://github.com/Rememberall/teadelish/wiki/Home/#1-advertisement)
-- [1.3.2 Sell data and statistics](https://github.com/Rememberall/teadelish/wiki/Home/#2-sell-data-and-statistics)
-- [1.3.3 Place of brands and locations](https://github.com/Rememberall/teadelish/wiki/Home/#133-placement-of-brands-and-locations)
-- [1.3.4 Investors](https://github.com/Rememberall/teadelish/wiki/Home/#134-investors)
-- [1.3.5 Build similar products for clients](https://github.com/Rememberall/teadelish/wiki/Home/#135-build-similar-products-for-clients)
+- [1.3.1 Advertisement](https://github.com/Rememberall/teadelish/wiki#1-advertisement)
+- [1.3.2 Sell data and statistics](https://github.com/Rememberall/teadelish/wiki#2-sell-data-and-statistics)
+- [1.3.3 Place of brands and locations](https://github.com/Rememberall/teadelish/wiki#133-placement-of-brands-and-locations)
+- [1.3.4 Investors](https://github.com/Rememberall/teadelish/wiki#134-investors)
+- [1.3.5 Build similar products for clients](https://github.com/Rememberall/teadelish/wiki#135-build-similar-products-for-clients)
 
 # Teadelish
 
