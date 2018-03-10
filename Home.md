@@ -2,7 +2,7 @@ Table of contents:
 - [Teadelish](https://github.com/Rememberall/teadelish/wiki/Home/#teadelish)
 - [1.1 What is Teadelish?](https://github.com/Rememberall/teadelish/wiki/Home/#what-is-teadelish)
 - [1.2 Who are the users?](https://github.com/Rememberall/teadelish/wiki/Home/#who-are-the-users)
-- [1.3 What is our main income? ](https://github.com/Rememberall/teadelish/wiki/Home/#what-is-our-main-income)
+- [1.3 What is our main income? ](https://github.com/Rememberall/teadelish/wiki#13-what-is-our-main-income)
 - [1.3.1 Advertisement](https://github.com/Rememberall/teadelish/wiki/Home/#1-advertisement)
 - [1.3.2 Sell data and statistics](https://github.com/Rememberall/teadelish/wiki/Home/#2-sell-data-and-statistics)
 - [1.3.3 Place of brands and locations](https://github.com/Rememberall/teadelish/wiki/Home/#133-placement-of-brands-and-locations)
