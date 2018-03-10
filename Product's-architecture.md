@@ -1,6 +1,6 @@
 Table of contents:
-- [Infrastructure](https://github.com/Rememberall/teadelish/wiki/Style-guide#infrastructure)
-- [Sources](https://github.com/Rememberall/teadelish/wiki/Style-guide#sources)
+- [Infrastructure](https://github.com/Rememberall/teadelish/wiki/Product's-architecture#infrastructure)
+- [Sources](https://github.com/Rememberall/teadelish/wiki/Product's-architecture#sources)
 
 # Infrastructure
 
