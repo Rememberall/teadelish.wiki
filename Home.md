@@ -23,11 +23,15 @@ They are mostly tea enthusiast but can be for anyone that wishes to keep an over
 
 ## 1.3 What is our main income? 
 
-1.3.1 Advertisement
-1.3.2 Sell data and statistics
-1.3.3 Placement of brands and locations
-1.3.4 Investors
-1.3.5 Build similar products for clients
+[1.3.1 Advertisement](https://github.com/Rememberall/teadelish/wiki#131-advertisement)
+
+[1.3.2 Sell data and statistics](https://github.com/Rememberall/teadelish/wiki#132-sell-data-and-statistics)
+
+[1.3.3 Place of brands and locations](https://github.com/Rememberall/teadelish/wiki#133-placement-of-brands-and-locations)
+
+[1.3.4 Investors](https://github.com/Rememberall/teadelish/wiki#134-investors)
+
+[1.3.5 Build similar products for clients](https://github.com/Rememberall/teadelish/wiki#135-build-similar-products-for-clients)
 
 ### 1.3.1 Advertisement
 Marketors that wish to broaden their advertisement of tea can use our Product as a platform for that. There will be a fee for space and time of the advertisement. This Product will only allow relevant advertisement for this users. 
