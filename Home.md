@@ -16,6 +16,7 @@ They are mostly tea enthusiast but can be for anyone that wishes to keep an over
 2. Sell data and statistics
 3. Placement of brands and locations
 4. Investors
+5. Build similar products for clients
 
 ### 1. Advertisers
 Marketors that wish to broaden their advertisement of tea can use our Product as a platform for that. There will be a fee for space and time of the advertisement. This Product will only allow relevant advertisement for this users. 
@@ -32,3 +33,6 @@ Whenever a user searches for a location or a brand, companies can pay a fee to m
 
 ### 4. Investors
 Investors can be grants from the government, stocks and other available investors that wish to participate in the Company's success.
+
+### 5. Build similar products for clients
+By building a component library the Company can reuse the Product and rebuild it for another purpose for clients. This can be a valuable source of income. The question is whether the Company will supply the service or hand it over to the client.
